@@ -1,0 +1,17 @@
+{
+  "name": "Pomodoro Pro PWA",
+  "short_name": "PomodoroPro",
+  "description": "A powerful focus timer with presets and statistics.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ba4949",
+  "theme_color": "#ba4949",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3662/3662741.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
