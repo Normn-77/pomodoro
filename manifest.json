@@ -1,11 +1,11 @@
 {
-  "name": "Pomodoro Pro PWA",
-  "short_name": "PomodoroPro",
-  "description": "A powerful focus timer with presets and statistics.",
+  "name": "Pomodoro Restricted Focus",
+  "short_name": "PomoRestricted",
+  "description": "Safety Orange Industrial Pomodoro PWA with high accuracy.",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#ba4949",
-  "theme_color": "#ba4949",
+  "background_color": "#ea580c",
+  "theme_color": "#ea580c",
   "icons": [
     {
       "src": "https://cdn-icons-png.flaticon.com/512/3662/3662741.png",
